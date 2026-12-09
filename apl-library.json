@@ -1,20 +1,20 @@
 {
-  "name": "rq_dashboard",
-  "package": "rq-dashboard",
-  "version": "1.0.0",
-  "title": "مكتبة rq_dashboard — مكتبة rq_dashboard للغة APL للغة APL",
-  "description": "مكتبة rq_dashboard للغة APL. كلمات عربية للغة APL تلف حزمة rq_dashboard.",
-  "entry": "rq_dashboard_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rq-dashboard"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rq_dashboard"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rq_dashboard"
+ "name": "rq_dashboard",
+ "package": "rq-dashboard",
+ "version": "1.0.0",
+ "title": "مكتبة rq_dashboard للغة APL",
+ "description": "مكتبة rq_dashboard للغة APL. كلمات عربية للغة APL تلف حزمة rq_dashboard.",
+ "entry": "rq_dashboard_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rq-dashboard"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rq_dashboard"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rq_dashboard"
 }
